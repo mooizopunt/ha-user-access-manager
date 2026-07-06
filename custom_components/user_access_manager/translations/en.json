@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "User Access Manager",
+        "description": "Create the User Access Manager panel. This integration hides dashboard content per user; it does not implement true Home Assistant RBAC."
+      }
+    },
+    "abort": {
+      "already_configured": "User Access Manager is already configured."
+    }
+  }
+}

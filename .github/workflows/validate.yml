@@ -1,0 +1,17 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  basic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check files
+        run: |
+          test -f custom_components/user_access_manager/manifest.json
+          test -f hacs.json
+          python -m json.tool custom_components/user_access_manager/manifest.json
+          python -m json.tool hacs.json
